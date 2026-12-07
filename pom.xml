@@ -29,9 +29,7 @@
 
 	<scm>
 		<url>https://github.com/damnardev-projects/maven-spring-boot-template</url>
-		<connection>scm:git:git://github.com/damnardev-projects/maven-spring-boot-template.git</connection>
-		<developerConnection>scm:git:git@github.com:damnardev-projects/maven-spring-boot-template.git
-		</developerConnection>
+		<connection>scm:git:https://github.com/damnardev-projects/maven-spring-boot-template.git</connection>
 		<tag>HEAD</tag>
 	</scm>
 
